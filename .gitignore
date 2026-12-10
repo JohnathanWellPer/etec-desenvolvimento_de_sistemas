@@ -1,0 +1,12 @@
+# Secrets, database backups, logs, and temporary files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.sql.bak
+
+# Editor and OS metadata
+.vscode/
+Thumbs.db
+.DS_Store
