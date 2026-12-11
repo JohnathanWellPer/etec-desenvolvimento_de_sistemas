@@ -1,99 +1,159 @@
 <div align="center">
   <h1>TechRecycle Vision</h1>
   <p>
-    <em>Agile Project Planning | ETEC - PTCC</em><br>
-    <em>Planejamento Ágil de Projetos | ETEC - PTCC</em>
+    <em>E-Waste Reverse Logistics &amp; Circular Tech Architecture — Capstone Vision Spec (ETEC · PTCC)</em><br>
+    <em>Especificação de Arquitetura para Logística Reversa de Lixo Eletrônico — PTCC (ETEC · DS2)</em>
   </p>
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
+    <a href="https://www.markdownguide.org/"><img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" /></a>
+    <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+    <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
+  <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>
   </p>
 </div>
 
-<br/>
-
-<div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Antigravity_(agy)-012456?style=for-the-badge&logo=powershell&logoColor=white" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
-</div>
-
-<br/>
-<hr/>
-<br/>
+---
 
 <div id="english"></div>
 
-## Study Context
+## Engineering Snapshot
 
-> This project serves as a foundational artifact in Agile Project Management and Systems Analysis. It demonstrates how to translate an abstract software idea into a structured Agile Vision Document, defining the core problem, stakeholders, business constraints, and United Nations Sustainable Development Goals (SDGs). It acts as a professional blueprint for a solo developer to execute a Minimum Viable Product (MVP).
+| 01 / Operational Problem | 02 / Applied Theory | 03 / Verification &amp; Craft |
+| :--- | :--- | :--- |
+| Bridge the gap between households/companies discarding e-waste and certified recycling points. | Apply **ETEC · PTCC** software engineering planning (actors, MVP scope, non-functional requirements). | Versioned `vision_document.md` defining clear system boundaries before implementation. |
 
-<br/>
+## Problem &amp; Applied Theory
 
-## The Application
+> Developed for **ETEC · Capstone Planning (PTCC)**, TechRecycle Vision defines the **product architecture, stakeholder workflows, and MVP scope** for a reverse-logistics platform connecting e-waste generators with certified collection centers.
 
-The "TechRecycle Vision Document" is a structured Markdown artifact that outlines the architecture, scope, and user stories for an e-waste reverse logistics platform. It specifies the requirements for connecting IT companies looking to sustainably dispose of hardware with NGOs in need of technology.
+## Architecture &amp; Tech X-Ray
 
-<br/>
+| Module | Responsibility | Key Symbols |
+| :--- | :--- | :--- |
+| `vision_document.md` | Complete product vision, problem statement, actors, MVP scope, and technical constraints | `Vision Specification` |
 
-## Business Rules (Applied Logic)
+<details>
+<summary><strong>Tech X-Ray — Execution &amp; Component Flow (Mermaid)</strong></summary>
 
-1. **Scrum of One Framework:** The document adapts standard Scrum roles (Product Owner, Scrum Master, Development Team) into a streamlined "Scrum of One" context, optimizing Agile ceremonies for solo portfolio development.
-2. **ESG & SDG Integration:** The project scope explicitly aligns the software's deliverables with global sustainability metrics, specifically targeting UN SDG 12 (Responsible Consumption and Production) and SDG 4 (Quality Education).
+```mermaid
+flowchart LR
+    Citizen["Citizen / Donor"] --> Platform["TechRecycle Platform"]
+    Company["Corporate Partner"] --> Platform
+    Platform --> Collector["Certified Collection Point"]
+```
 
-<br/>
+</details>
+
+## Operational Flow
+
+```mermaid
+flowchart TD
+    Req["Register E-Waste Item"] --> Match["Match Nearby Certified Point"]
+    Match --> Drop["Schedule Drop-off / Pickup"]
+    Drop --> Trace["Confirm Disposal & Impact Record"]
+```
+
+## Domain Contract &amp; Guardrails
+
+| Operation / Rule | Precondition | Effect | Guardrail |
+| :--- | :--- | :--- | :--- |
+| `MVP Scope Boundary` | Core actor flows defined | Focuses on discovery, scheduling, and traceability | Defers payment/gamification to post-MVP |
 
 ## How to Run (Local Deploy)
 
-1. Clone this repository to your local environment.
-2. Open the directory in your preferred code editor (e.g., Notepad++).
-3. Open the `vision_document.md` file to review the Agile planning constraints and user stories.
-4. Render the Markdown file using any standard viewer or directly on GitHub.
+```powershell
+Get-Content vision_document.md
+```
 
-<br/>
-<hr/>
-<br/>
+<details>
+<summary><strong>Verified Local Behavior</strong></summary>
+
+```text
+Structured Markdown specification ready for TCC implementation phase.
+```
+
+</details>
+
+> [!NOTE]
+> **Scope &amp; Evolution:** Planning artifact (`vision_document.md`). Next module phase transitions this spec into database modeling and web/API implementation.
+
+<br/><hr/><br/>
 
 <div id="portuguese"></div>
 
-## Contexto do Estudo
+## Resumo de Engenharia
 
-> Este projeto atua como um artefato fundamental em Gestão Ágil de Projetos e Análise de Sistemas. Ele demonstra como traduzir uma ideia abstrata de software em um Documento de Visão Ágil estruturado, definindo o problema central, stakeholders, restrições de negócio e os Objetivos de Desenvolvimento Sustentável (ODS) da ONU. Funciona como um projeto profissional para um desenvolvedor solo executar um Produto Mínimo Viável (MVP).
+| 01 / Dor Operacional | 02 / Teoria Aplicada | 03 / Verificação e Qualidade |
+| :--- | :--- | :--- |
+| Conectar cidadãos e empresas que descartam eletrônicos a pontos certificados de reciclagem. | Aplicar planejamento de engenharia (**ETEC · PTCC**: atores, escopo MVP, requisitos e riscos). | Documento `vision_document.md` versionado definindo fronteiras antes da codificação. |
 
-<br/>
+## Problema Real e Base Teórica
 
-## A Aplicação
+> Desenvolvido para **ETEC · Planejamento de TCC (PTCC)**, o TechRecycle Vision define a **arquitetura de produto, fluxos de atores e escopo MVP** de uma plataforma de logística reversa conectando geradores de lixo eletrônico a pontos certificados.
 
-O "Documento de Visão TechRecycle" é um artefato estruturado em Markdown que delineia a arquitetura, o escopo e as histórias de usuário para uma plataforma de logística reversa de lixo eletrônico (e-waste). Ele especifica os requisitos para conectar empresas de TI que buscam descartar hardware de forma sustentável com ONGs que necessitam de tecnologia.
+## Arquitetura &amp; Raio-X Técnico
 
-<br/>
+| Módulo | Responsabilidade | Símbolos Principais |
+| :--- | :--- | :--- |
+| `vision_document.md` | Visão completa do produto, problema, atores, escopo MVP e restrições técnicas | `Especificação de Visão` |
 
-## Regras de Negócio (Lógica Aplicada)
+<details>
+<summary><strong>Raio-X Técnico — Fluxo de Execução e Componentes (Mermaid)</strong></summary>
 
-1. **Framework Scrum of One:** O documento adapta os papéis padrão do Scrum (Product Owner, Scrum Master, Equipe de Desenvolvimento) para um contexto enxuto de "Scrum of One", otimizando as cerimônias ágeis para o desenvolvimento solo de portfólio.
-2. **Integração ESG e ODS:** O escopo do projeto alinha explicitamente as entregas do software com métricas globais de sustentabilidade, focando especificamente no ODS 12 (Consumo e Produção Responsáveis) e ODS 4 (Educação de Qualidade) da ONU.
+```mermaid
+flowchart LR
+    Citizen["Cidadão / Doador"] --> Platform["Plataforma TechRecycle"]
+    Company["Empresa Parceira"] --> Platform
+    Platform --> Collector["Ponto de Coleta Certificado"]
+```
 
-<br/>
+</details>
+
+## Fluxo Operacional
+
+```mermaid
+flowchart TD
+    Req["Cadastrar Eletrônico"] --> Match["Localizar Ponto Certificado"]
+    Match --> Drop["Agendar Entrega / Coleta"]
+    Drop --> Trace["Confirmar Descarte e Registro"]
+```
+
+## Contrato de Domínio e Travas
+
+| Operação / Regra | Pré-condição | Efeito | Trava (`Guardrail`) |
+| :--- | :--- | :--- | :--- |
+| `Fronteira do MVP` | Fluxos principais definidos | Foca em localização, agendamento e rastreabilidade | Posterga gamificação/pagamentos para pós-MVP |
 
 ## Como Executar (Deploy Local)
 
-1. Faça o clone deste repositório para o seu ambiente local.
-2. Abra o diretório no seu editor de código preferido (ex: Notepad++).
-3. Abra o arquivo `vision_document.md` para revisar as restrições de planejamento ágil e as histórias de usuário.
-4. Renderize o arquivo Markdown usando qualquer visualizador padrão ou diretamente no GitHub.
+```powershell
+Get-Content vision_document.md
+```
+
+<details>
+<summary><strong>Comportamento Local Verificado</strong></summary>
+
+```text
+Especificação estruturada em Markdown pronta para a fase de implementação do TCC.
+```
+
+</details>
+
+> [!NOTE]
+> **Escopo e Evolução:** Artefato de planejamento (`vision_document.md`). A etapa seguinte converte esta especificação em modelagem de banco e implementação.
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-B30000?style=for-the-badge&logo=github&logoColor=white" alt="Return to Root" />
+    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-D13239?style=for-the-badge&logo=github&logoColor=white" alt="Return_to_ETEC_Root" />
+  </a>
+  <a href="https://johnathanpereira.com.br/">
+    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
 </div>

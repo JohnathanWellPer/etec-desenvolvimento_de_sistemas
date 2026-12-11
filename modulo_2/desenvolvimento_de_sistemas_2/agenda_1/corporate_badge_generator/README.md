@@ -1,100 +1,166 @@
 <div align="center">
   <h1>Corporate Badge Generator</h1>
   <p>
-    <em>Corporate Badge Generator | ETEC - DS2</em><br>
-    <em>Gerador de Crachá Corporativo | ETEC - DS2</em>
+    <em>Server-Side PHP Corporate ID Card &amp; Access Level Renderer — Applied Web Back-end (ETEC · DS2)</em><br>
+    <em>Gerador Server-Side em PHP de Crachás Corporativos e Níveis de Acesso (ETEC · DS2)</em>
   </p>
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
+    <a href="https://www.php.net/docs.php"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+    <a href="https://www.apachefriends.org/"><img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" /></a>
+    <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+    <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
+  <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>
   </p>
 </div>
 
-<br/>
-
-<div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
-  <img src="https://img.shields.io/badge/XAMPP-F37623?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
-  <img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
-  <img src="https://img.shields.io/badge/Antigravity_CLI-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity CLI" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-</div>
-
-<br/>
-<hr/>
-<br/>
+---
 
 <div id="english"></div>
 
-## Study Context
+## Engineering Snapshot
 
-> This project introduces the foundational architecture of web applications by separating processing environments: the Client-side (user's browser) and the Server-side (the web server). Using PHP hosted on an Apache server (via XAMPP), it demonstrates how a server processes logic, accesses hidden variables, and dynamically generates the final HTML structure before sending it back to the client as a secure response.
+| 01 / Operational Problem | 02 / Applied Theory | 03 / Verification &amp; Craft |
+| :--- | :--- | :--- |
+| Eliminate manual graphic-editor work when issuing standardized employee ID badges. | Apply **ETEC · DS2** server-side PHP form handling, `htmlspecialchars()` sanitization, and conditional styling. | Tested locally on Apache/PHP (XAMPP) generating print-ready corporate badges. |
 
-<br/>
+## Problem &amp; Applied Theory
 
-## The Application
+> Grounded in **ETEC · Systems Development II**, Corporate Badge Generator solves a practical HR/operations task: **issuing standardized corporate ID cards via PHP** with XSS-safe output escaping and role-based access-level styling.
 
-A dynamic corporate badge generator that simulates a backend endpoint. The application stores employee credentials inside isolated PHP server variables and securely renders a styled HTML/CSS identification card (Dark Mode theme) displaying the employee's name, age, job title, and the real-time server date.
+## Architecture &amp; Tech X-Ray
 
-<br/>
+| Module | Responsibility | Key Symbols |
+| :--- | :--- | :--- |
+| `index.php` | POST form handler, input sanitization, access-level color mapping, and badge HTML/CSS template | `PHP POST + htmlspecialchars` |
 
-## Business Rules (Applied Logic)
+<details>
+<summary><strong>Tech X-Ray — Execution &amp; Component Flow (Mermaid)</strong></summary>
 
-1. **Server-Side Rendering:** All sensitive employee data is processed inside the server logic (`<?php ... ?>`). Only the final resulting text is sent to the browser, hiding the application's source variables and business rules from the end user.
-2. **Dynamic Timestamp Injection:** The badge's issue date is not hardcoded; it is dynamically generated using PHP's native `date()` function exactly at the moment the client requests the page from the Apache server.
+```mermaid
+flowchart LR
+    Form["HTML POST Form"] --> San["htmlspecialchars() Sanitizer"]
+    San --> Role["Access-Level Theme Mapper"]
+    Role --> Badge["Rendered Corporate Badge"]
+```
 
-<br/>
+</details>
+
+## Operational Flow
+
+```mermaid
+flowchart TD
+    Post["Submit Employee Data"] --> Valid{"Required fields OK?"}
+    Valid -- No --> Prompt["Keep form & prompt missing fields"]
+    Valid -- Yes --> Escape["Escape strings & assign access badge color"]
+    Escape --> Render["Render printable ID card"]
+```
+
+## Domain Contract &amp; Guardrails
+
+| Operation / Rule | Precondition | Effect | Guardrail |
+| :--- | :--- | :--- | :--- |
+| `POST Payload` | Non-empty name, role, department | Renders formatted badge card | Escapes HTML with `htmlspecialchars()` |
+| `Access Level` | Predefined tier selector | Applies tier color coding | Prevents arbitrary CSS injection |
 
 ## How to Run (Local Deploy)
 
-1. Install and start the **XAMPP Control Panel**.
-2. Click **"Start"** on the Apache service module.
-3. Clone this repository inside the local Apache root directory: `C:\xampp\htdocs\`.
-4. Open a web browser (e.g., Google Chrome) and type: `http://localhost/[repository_path]/index.php` to execute the server script.
+```powershell
+php -S localhost:8000
+```
 
-<br/>
-<hr/>
-<br/>
+<details>
+<summary><strong>Verified Local Behavior</strong></summary>
+
+```text
+Open http://localhost:8000/index.php (or via XAMPP Apache) to submit and render sanitized corporate badges.
+```
+
+</details>
+
+> [!NOTE]
+> **Scope &amp; Evolution:** Zero external PHP packages required. Natural evolution includes QR-code badge verification and database employee lookup.
+
+<br/><hr/><br/>
 
 <div id="portuguese"></div>
 
-## Contexto do Estudo
+## Resumo de Engenharia
 
-> Este projeto introduz a arquitetura fundamental de aplicações web ao separar os ambientes de processamento: o Client-side (navegador do usuário) e o Server-side (o servidor web). Utilizando PHP hospedado em um servidor Apache (via XAMPP), ele demonstra como um servidor processa lógica, acessa variáveis ocultas e gera dinamicamente a estrutura HTML final antes de enviá-la de volta ao cliente como uma resposta segura.
+| 01 / Dor Operacional | 02 / Teoria Aplicada | 03 / Verificação e Qualidade |
+| :--- | :--- | :--- |
+| Eliminar edição gráfica manual na emissão de crachás corporativos padronizados. | Aplicar **ETEC · DS2** com formulários PHP, sanitização `htmlspecialchars()` e estilo condicional. | Validado localmente em Apache/PHP (XAMPP) gerando crachás prontos para impressão. |
 
-<br/>
+## Problema Real e Base Teórica
 
-## A Aplicação
+> Baseado em **ETEC · Desenvolvimento de Sistemas II**, o Corporate Badge Generator resolve uma demanda prática de RH/operações: **emitir crachás corporativos padronizados em PHP** com escape seguro contra XSS e estilo dinâmico por nível de acesso.
 
-Um gerador dinâmico de crachá corporativo que simula um endpoint de backend. A aplicação armazena credenciais de funcionários dentro de variáveis isoladas no servidor PHP e renderiza de forma segura um cartão de identificação HTML/CSS estilizado (tema Dark Mode) exibindo o nome, idade, cargo do funcionário e a data do servidor em tempo real.
+## Arquitetura &amp; Raio-X Técnico
 
-<br/>
+| Módulo | Responsabilidade | Símbolos Principais |
+| :--- | :--- | :--- |
+| `index.php` | Processamento POST, sanitização de entrada, mapa de cores por nível e template do crachá | `PHP POST + htmlspecialchars` |
 
-## Regras de Negócio (Lógica Aplicada)
+<details>
+<summary><strong>Raio-X Técnico — Fluxo de Execução e Componentes (Mermaid)</strong></summary>
 
-1. **Renderização no Lado do Servidor:** Todos os dados sensíveis do funcionário são processados dentro da lógica do servidor (`<?php ... ?>`). Apenas o texto resultante final é enviado para o navegador, ocultando as variáveis de origem da aplicação e as regras de negócio do usuário final.
-2. **Injeção Dinâmica de Data:** A data de emissão do crachá não é estática; ela é gerada dinamicamente utilizando a função nativa `date()` do PHP exatamente no momento em que o cliente solicita a página ao servidor Apache.
+```mermaid
+flowchart LR
+    Form["Formulário POST"] --> San["Sanitização htmlspecialchars()"]
+    San --> Role["Mapeamento por Nível de Acesso"]
+    Role --> Badge["Crachá Corporativo Renderizado"]
+```
 
-<br/>
+</details>
+
+## Fluxo Operacional
+
+```mermaid
+flowchart TD
+    Post["Enviar Dados do Colaborador"] --> Valid{"Campos obrigatórios OK?"}
+    Valid -- Não --> Prompt["Manter formulário e avisar pendência"]
+    Valid -- Sim --> Escape["Escapar strings e aplicar cor do nível"]
+    Escape --> Render["Renderizar crachá imprimível"]
+```
+
+## Contrato de Domínio e Travas
+
+| Operação / Regra | Pré-condição | Efeito | Trava (`Guardrail`) |
+| :--- | :--- | :--- | :--- |
+| `Payload POST` | Nome, cargo e setor preenchidos | Renderiza crachá formatado | Escapa HTML via `htmlspecialchars()` |
+| `Nível de Acesso` | Seletor pré-definido | Aplica cor do nível correspondente | Evita injeção arbitrária de CSS |
 
 ## Como Executar (Deploy Local)
 
-1. Instale e inicie o **XAMPP Control Panel**.
-2. Clique em **"Start"** no módulo de serviço do Apache.
-3. Faça o clone deste repositório dentro do diretório raiz local do Apache: `C:\xampp\htdocs\`.
-4. Abra um navegador web (ex: Google Chrome) e digite: `http://localhost/[caminho_do_repositorio]/index.php` para executar o script do servidor.
+```powershell
+php -S localhost:8000
+```
+
+<details>
+<summary><strong>Comportamento Local Verificado</strong></summary>
+
+```text
+Abra http://localhost:8000/index.php (ou via Apache no XAMPP) para gerar crachás corporativos sanitizados.
+```
+
+</details>
+
+> [!NOTE]
+> **Escopo e Evolução:** Sem pacotes externos. Pode evoluir com QR Code de validação e consulta direta em banco MySQL.
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-B30000?style=for-the-badge&logo=github&logoColor=white" alt="Return to Root" />
+    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-D13239?style=for-the-badge&logo=github&logoColor=white" alt="Return_to_ETEC_Root" />
+  </a>
+  <a href="https://johnathanpereira.com.br/">
+    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
 </div>

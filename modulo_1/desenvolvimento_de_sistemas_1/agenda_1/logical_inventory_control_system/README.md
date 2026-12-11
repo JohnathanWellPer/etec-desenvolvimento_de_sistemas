@@ -1,113 +1,169 @@
 <div align="center">
   <h1>Logical Inventory Control System</h1>
   <p>
-    <em>Warehouse Management Tool | ETEC - DS 1</em><br>
-    <em>Sistema de Controle Lógico de Estoque | ETEC - DS 1</em>
+    <em>Stock Movement &amp; Low-Stock Alert Interface — Applied Systems Logic (ETEC · DS1)</em><br>
+    <em>Interface de Movimentação e Alerta de Estoque Mínimo — Lógica de Sistemas Aplicada (ETEC · DS1)</em>
   </p>
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
+    <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+    <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+    <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
+  <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>
   </p>
 </div>
 
-<br/>
-
-<div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
-</div>
-
-<br/>
-<hr/>
-<br/>
+---
 
 <div id="english"></div>
 
-## Study Context
+## Engineering Snapshot
 
-> Project developed as the practical basis for the **Systems Development 1 (DS 1) course at ETEC**. The academic objective was the study of algorithm fundamentals: the continuous flow of **Input, Processing, and Output**. To elevate the study level, the use of theoretical pseudocode was replaced by the creation of a real, functional application.
+| 01 / Operational Problem | 02 / Applied Theory | 03 / Verification &amp; Craft |
+| :--- | :--- | :--- |
+| Prevent stockouts and negative balances caused by unvalidated manual inventory logs. | Apply **ETEC · DS1** conditional logic and state validation inside a single-file web tool. | Validates intake/dispatch quantities and triggers low-stock alerts immediately in the browser. |
 
-<br/>
+## Problem &amp; Applied Theory
 
-## The Application
+> Grounded in **ETEC · Systems Development I**, this tool models **warehouse intake, dispatch, and minimum-threshold monitoring**, blocking negative stock transitions before they corrupt inventory counts.
 
-An autonomous client-side web tool for warehouse management and control. The system processes material write-offs in real-time and issues dynamic visual feedback (DOM Manipulation) based on the company's current inventory health.
+## Architecture &amp; Tech X-Ray
 
-<br/>
+| Module | Responsibility | Key Symbols |
+| :--- | :--- | :--- |
+| `index.html` | Self-contained HTML5/CSS3/JS inventory table, movement form, and validation logic | `Single-file web app` |
 
-## Business Rules (Applied Logic)
+<details>
+<summary><strong>Tech X-Ray — Execution &amp; Component Flow (Mermaid)</strong></summary>
 
-The system's intelligence was structured under three logical pillars of software engineering:
+```mermaid
+flowchart LR
+    Form["Movement Form"] --> Guard["Balance & Threshold Guard"]
+    Guard --> Table["Live Inventory Table"]
+    Guard --> Alert["Low-Stock Badge"]
+```
 
-1. **Input (Validation):** *Guard Clauses* intercept the request and block processing if the user submits empty fields or invalid data formats.
-2. **Processing:** Instant calculation of the final balance (`Current Inventory - Withdrawn Quantity`).
-3. **Output (Conditionals):**
-   - `Balance < 0` ➔ **Block:** Data consistency error (impossible to withdraw more units than the system holds).
-   - `Balance <= 5` ➔ **Alert:** Withdrawal approved with reservations. The interface applies a "Critical Inventory" flag indicating the need for restocking.
-   - `Balance > 5` ➔ **Success:** Withdrawal approved, certifying a standard and healthy inventory status.
+</details>
 
-<br/>
+## Operational Flow
+
+```mermaid
+flowchart TD
+    Req["Dispatch Request (qty)"] --> Check{"qty <= balance?"}
+    Check -- No --> Block["Reject negative balance"]
+    Check -- Yes --> Update["Update balance"]
+    Update --> Min{"balance <= min?"}
+    Min -- Yes --> Flag["Show Low-Stock Alert"]
+    Min -- No --> Ok["Show Healthy Status"]
+```
+
+## Domain Contract &amp; Guardrails
+
+| Operation / Rule | Precondition | Effect | Guardrail |
+| :--- | :--- | :--- | :--- |
+| `Intake (+qty)` | Positive integer quantity | Increments item balance | Rejects zero or negative values |
+| `Dispatch (-qty)` | `qty <= current_balance` | Decrements balance and checks threshold | Blocks negative inventory |
 
 ## How to Run (Local Deploy)
 
-As a native web application, the system requires no installation of packages, dependencies, databases, or servers (such as Apache/PHP).
+```powershell
+start index.html
+```
 
-1. Clone this repository or download the files.
-2. Navigate to the folder and double-click the `estoque.html` file.
-3. The interface will automatically open in your default web browser, fully ready for interactions and testing.
+<details>
+<summary><strong>Verified Local Behavior</strong></summary>
 
-<br/>
-<hr/>
-<br/>
+```text
+Self-contained browser app; enforces non-negative balances and highlights low-stock items.
+```
+
+</details>
+
+> [!NOTE]
+> **Scope &amp; Evolution:** Zero external dependencies. Natural evolution includes MySQL/PHP persistence (`PDO`) and CSV movement export.
+
+<br/><hr/><br/>
 
 <div id="portuguese"></div>
 
-## Contexto do Estudo
+## Resumo de Engenharia
 
-> Projeto desenvolvido como base prática da **disciplina de Desenvolvimento de Sistemas 1 (DS 1) da ETEC**. O objetivo acadêmico foi o estudo dos fundamentos de algoritmos: o fluxo contínuo de **Entrada, Processamento e Saída**. Para elevar o nível do estudo, o uso de pseudocódigos teóricos foi substituído pela criação de uma aplicação real e funcional.
+| 01 / Dor Operacional | 02 / Teoria Aplicada | 03 / Verificação e Qualidade |
+| :--- | :--- | :--- |
+| Evitar rupturas e saldos negativos por registros manuais sem validação. | Aplicar lógica condicional e trava de saldo (**ETEC · DS1**) em aplicação web autocontida. | Valida entradas/saídas e dispara alertas de estoque mínimo em tempo real no navegador. |
 
-<br/>
+## Problema Real e Base Teórica
 
-## A Aplicação
+> Apoiado em **ETEC · Desenvolvimento de Sistemas I**, o sistema modela **entradas, saídas e monitoramento de estoque mínimo**, bloqueando baixas acima do saldo disponível antes de corromper o inventário.
 
-Uma ferramenta autônoma operando no lado do cliente (Client-Side) para gestão e controle de almoxarifado. O sistema processa baixas de materiais em tempo real e emite feedbacks visuais dinâmicos (DOM Manipulation) com base na saúde atual do inventário da empresa.
+## Arquitetura &amp; Raio-X Técnico
 
-<br/>
+| Módulo | Responsabilidade | Símbolos Principais |
+| :--- | :--- | :--- |
+| `index.html` | Aplicação autocontida HTML5/CSS3/JS com tabela, formulário e travas de saldo | `Web app em arquivo único` |
 
-## Regras de Negócio (Lógica Aplicada)
+<details>
+<summary><strong>Raio-X Técnico — Fluxo de Execução e Componentes (Mermaid)</strong></summary>
 
-A inteligência do sistema foi estruturada sob três pilares lógicos de engenharia de software:
+```mermaid
+flowchart LR
+    Form["Formulário de Movimentação"] --> Guard["Trava de Saldo e Mínimo"]
+    Guard --> Table["Tabela de Estoque"]
+    Guard --> Alert["Alerta de Estoque Baixo"]
+```
 
-1. **Entrada (Validação):** *Cláusulas de Guarda* (Guard Clauses) interceptam a requisição e bloqueiam o processamento caso o usuário envie campos vazios ou formatos de dados inválidos.
-2. **Processamento:** Cálculo instantâneo do saldo final (`Estoque Atual - Quantidade Retirada`).
-3. **Saída (Condicionais):**
-   - `Saldo < 0` ➔ **Bloqueio:** Erro de consistência de dados (impossível retirar mais unidades do que o sistema possui).
-   - `Saldo <= 5` ➔ **Alerta:** Baixa aprovada com ressalvas. A interface aplica a flag de "Estoque Crítico" indicando necessidade de reposição.
-   - `Saldo > 5` ➔ **Sucesso:** Baixa aprovada atestando status padrão e saudável do inventário.
+</details>
 
-<br/>
+## Fluxo Operacional
+
+```mermaid
+flowchart TD
+    Req["Solicitação de Saída (qtd)"] --> Check{"qtd <= saldo?"}
+    Check -- Não --> Block["Bloquear saldo negativo"]
+    Check -- Sim --> Update["Atualizar saldo"]
+    Update --> Min{"saldo <= mínimo?"}
+    Min -- Sim --> Flag["Exibir Alerta de Estoque Baixo"]
+    Min -- Não --> Ok["Exibir Status Normal"]
+```
+
+## Contrato de Domínio e Travas
+
+| Operação / Regra | Pré-condição | Efeito | Trava (`Guardrail`) |
+| :--- | :--- | :--- | :--- |
+| `Entrada (+qtd)` | Quantidade inteira positiva | Incrementa saldo do item | Rejeita valores <= 0 |
+| `Saída (-qtd)` | `qtd <= saldo_atual` | Decrementa saldo e checa mínimo | Bloqueia saldo negativo |
 
 ## Como Executar (Deploy Local)
 
-Por ser uma aplicação web nativa, o sistema não exige instalação de pacotes, dependências, bancos de dados ou servidores (como Apache/PHP).
+```powershell
+start index.html
+```
 
-1. Faça o clone deste repositório ou o download dos arquivos.
-2. Navegue até a pasta e dê um duplo clique no arquivo `estoque.html`.
-3. A interface abrirá automaticamente no seu navegador web padrão, totalmente pronta para interações e testes.
+<details>
+<summary><strong>Comportamento Local Verificado</strong></summary>
+
+```text
+Aplicação autocontida no navegador; impede saldo negativo e destaca itens abaixo do mínimo.
+```
+
+</details>
+
+> [!NOTE]
+> **Escopo e Evolução:** Zero dependências externas. Pode evoluir com persistência PHP/MySQL (`PDO`) e exportação CSV de movimentações.
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-B30000?style=for-the-badge&logo=github&logoColor=white" alt="Return to Root" />
+    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-D13239?style=for-the-badge&logo=github&logoColor=white" alt="Return_to_ETEC_Root" />
+  </a>
+  <a href="https://johnathanpereira.com.br/">
+    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
 </div>

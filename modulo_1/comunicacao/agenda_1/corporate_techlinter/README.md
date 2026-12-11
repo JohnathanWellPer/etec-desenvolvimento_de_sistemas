@@ -1,110 +1,169 @@
 <div align="center">
   <h1>Corporate TechLinter</h1>
   <p>
-    <em>Technical Writing Analyzer & Auto-Corrector | ETEC - Communication</em><br>
-    <em>Analisador e Auto-Corretor de Redação Técnica | ETEC - Comunicação</em>
+    <em>Technical Writing Linter &amp; Auto-Corrector — Applied Communication (ETEC · DS1)</em><br>
+    <em>Linter e Corretor Automático de Escrita Técnica — Comunicação Aplicada (ETEC · DS1)</em>
   </p>
-
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
+    <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+    <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+    <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
+  <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>
   </p>
 </div>
 
-<br/>
-
-<div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
-</div>
-
-<br/>
-<hr/>
-<br/>
+---
 
 <div id="english"></div>
 
-## Study Context
+## Engineering Snapshot
 
-> Project developed as the practical basis for the Communication course at ETEC. The academic objective was the study of language, communication barriers, and technical writing. To elevate the study level, the theoretical concepts of grammar deviations (barbarisms, pleonasms, solecisms) were translated into a real, functional application.
+| 01 / Operational Problem | 02 / Applied Theory | 03 / Verification &amp; Craft |
+| :--- | :--- | :--- |
+| Catch informal phrasing, formatting flaws, and weak clarity in corporate/technical messages. | Apply **ETEC · Communication** writing standards via deterministic JavaScript regex rules. | Live browser linter with instant corrections and one-click `copyText()` export. |
 
-<br/>
+## Problem &amp; Applied Theory
 
-## The Application
+> Translating **ETEC · Communication** into a developer-style tool, Corporate TechLinter acts as a **writing linter for technical emails and docs**, flagging informal terms and applying deterministic clarity fixes in the browser.
 
-An autonomous client-side web tool for corporate text analysis. The system parses drafts in real-time, highlights grammar deviations, explains the technical errors, and generates an auto-corrected version ready for clipboard copying.
+## Architecture &amp; Tech X-Ray
 
-<br/>
+| Module | Responsibility | Key Symbols |
+| :--- | :--- | :--- |
+| `index.html` | Text editor, lint report panel, and action controls | `DOM layout` |
+| `style.css` | Clean editor & diagnostic badge styling | `UI styles` |
+| `app.js` | Regex rule engine and clipboard copy helper | `analyzeText, copyText` |
 
-## Business Rules (Applied Logic)
+<details>
+<summary><strong>Tech X-Ray — Execution &amp; Component Flow (Mermaid)</strong></summary>
 
-The system's intelligence was structured under four logical pillars of software engineering:
+```mermaid
+flowchart LR
+    Draft["Raw Draft"] --> Engine["analyzeText() Regex Rules"]
+    Engine --> Report["Lint Issues + Corrected Output"]
+    Report --> Copy["copyText()"]
+```
 
-1. **Rapid Prototyping -> Separation of Concerns (SoC):** The project was initially developed as a single file to validate the core logic quickly without routing overhead. Once the Proof of Concept (POC) was approved, the codebase was refactored into three distinct layers (HTML, CSS, JS), heavily improving maintainability and enabling browser caching.
-2. **Regular Expressions (Regex) Engine:** The lexical analysis engine is powered by JavaScript Regex. Patterns like `/\b(word)\b/gi` were utilized to ensure exact word boundaries (`\b`), preventing partial matches inside other words.
-3. **Dynamic DOM Manipulation:** The UI does not rely on page reloads. The JS engine dynamically injects formatted HTML directly into the Document Object Model (DOM) using ES6 Template Literals.
-4. **Clipboard API Integration:** To maximize workflow efficiency, the native `navigator.clipboard.writeText()` API was integrated, allowing users to copy the auto-corrected text with a single click, providing immediate visual feedback.
+</details>
 
-<br/>
+## Operational Flow
+
+```mermaid
+flowchart TD
+    Input["Paste Technical Text"] --> Scan["Run style & clarity patterns"]
+    Scan --> Match{"Issues found?"}
+    Match -- Yes --> Fix["Highlight & suggest corporate replacement"]
+    Match -- No --> Clean["Mark text compliant"]
+```
+
+## Domain Contract &amp; Guardrails
+
+| Operation / Rule | Precondition | Effect | Guardrail |
+| :--- | :--- | :--- | :--- |
+| `analyzeText()` | Non-empty text string | Applies clarity/formality rules | Zero external NLP/API calls |
+| `copyText()` | Analyzed text output | Copies sanitized draft to clipboard | Prevents manual copy errors |
 
 ## How to Run (Local Deploy)
 
-As a native web application, the system requires no installation of packages, dependencies, databases, or servers (such as Apache/PHP).
+```powershell
+start index.html
+```
 
-1. Clone this repository or download the files.
-2. Navigate to the folder and double-click the `index.html` file.
-3. The interface will automatically open in your default web browser, fully ready for interactions and testing.
+<details>
+<summary><strong>Verified Local Behavior</strong></summary>
 
-<br/>
-<hr/>
-<br/>
+```text
+Runs offline in browser; highlights informal patterns and outputs clean corporate phrasing.
+```
+
+</details>
+
+> [!NOTE]
+> **Scope &amp; Evolution:** Pure HTML5/CSS3/JS. Can be expanded with configurable JSON rule dictionaries.
+
+<br/><hr/><br/>
 
 <div id="portuguese"></div>
 
-## Contexto do Estudo
+## Resumo de Engenharia
 
-> Projeto desenvolvido como base prática da disciplina de Comunicação da ETEC. O objetivo acadêmico foi o estudo da linguagem, vícios de comunicação e redação técnica. Para elevar o nível do estudo, os conceitos teóricos de desvios gramaticais (barbarismos, pleonasmos, solecismos) foram materializados na criação de uma aplicação real e funcional.
+| 01 / Dor Operacional | 02 / Teoria Aplicada | 03 / Verificação e Qualidade |
+| :--- | :--- | :--- |
+| Detectar vícios de linguagem e falhas de clareza em comunicados corporativos e técnicos. | Aplicar normas de redação (**ETEC · Comunicação**) via regras determinísticas em JavaScript. | Linter web instantâneo com sugestões e cópia rápida (`copyText()`). |
 
-<br/>
+## Problema Real e Base Teórica
 
-## A Aplicação
+> Traduzindo **ETEC · Comunicação** para uma ferramenta estilo dev, o Corporate TechLinter funciona como um **linter de escrita para e-mails e docs técnicos**, apontando informalidades e aplicando correções determinísticas no navegador.
 
-Uma ferramenta autônoma operando no lado do cliente (Client-Side) para análise de textos corporativos. O sistema varre os rascunhos, destaca desvios gramaticais, explica o erro técnico e gera uma versão corrigida automaticamente pronta para cópia.
+## Arquitetura &amp; Raio-X Técnico
 
-<br/>
+| Módulo | Responsabilidade | Símbolos Principais |
+| :--- | :--- | :--- |
+| `index.html` | Editor de texto, painel de diagnóstico e controles | `Estrutura DOM` |
+| `style.css` | Estilização limpa de editor e alertas | `Estilos UI` |
+| `app.js` | Motor de regras regex e cópia para clipboard | `analyzeText, copyText` |
 
-## Regras de Negócio (Lógica Aplicada)
+<details>
+<summary><strong>Raio-X Técnico — Fluxo de Execução e Componentes (Mermaid)</strong></summary>
 
-A inteligência do sistema foi estruturada sob quatro pilares lógicos de engenharia de software:
+```mermaid
+flowchart LR
+    Draft["Rascunho"] --> Engine["analyzeText() Regras Regex"]
+    Engine --> Report["Alertas + Texto Corrigido"]
+    Report --> Copy["copyText()"]
+```
 
-1. **Prototipagem Rápida -> Separação de Responsabilidades (SoC):** O projeto foi inicialmente desenvolvido em um único arquivo para validar a lógica central rapidamente. Após a aprovação da Prova de Conceito (POC), o código foi refatorado em três camadas (HTML, CSS, JS), facilitando a manutenção e permitindo o uso de cache pelo navegador.
-2. **Motor de Expressões Regulares (Regex):** O motor de análise léxica é alimentado por Regex. Padrões como `/\b(palavra)\b/gi` foram utilizados para garantir a detecção de limites exatos de palavras (`\b`), impedindo que o algoritmo corte palavras pela metade.
-3. **Manipulação Dinâmica do DOM:** A interface não depende de recarregamento de página. O JS injeta HTML formatado diretamente no DOM utilizando Template Literals do ES6.
-4. **Integração da API de Clipboard:** Para maximizar a eficiência, foi integrada a API nativa do navegador (`Clipboard API`), permitindo que o usuário copie o texto auto-corrigido com um único clique.
+</details>
 
-<br/>
+## Fluxo Operacional
+
+```mermaid
+flowchart TD
+    Input["Colar Texto Técnico"] --> Scan["Executar padrões de estilo e clareza"]
+    Scan --> Match{"Ocorrências?"}
+    Match -- Sim --> Fix["Destacar e sugerir substituição formal"]
+    Match -- Não --> Clean["Marcar texto conforme"]
+```
+
+## Contrato de Domínio e Travas
+
+| Operação / Regra | Pré-condição | Efeito | Trava (`Guardrail`) |
+| :--- | :--- | :--- | :--- |
+| `analyzeText()` | Texto não vazio | Aplica regras de clareza e formalidade | Zero chamadas externas |
+| `copyText()` | Texto revisado | Copia versão limpa para o clipboard | Evita erro manual de seleção |
 
 ## Como Executar (Deploy Local)
 
-Por ser uma aplicação web nativa, o sistema não exige instalação de pacotes, dependências, bancos de dados ou servidores (como Apache/PHP).
+```powershell
+start index.html
+```
 
-1. Faça o clone deste repositório ou o download dos arquivos.
-2. Navegue até a pasta e dê um duplo clique no arquivo `index.html`.
-3. A interface abrirá automaticamente no seu navegador web padrão, totalmente pronta para interações e testes.
+<details>
+<summary><strong>Comportamento Local Verificado</strong></summary>
+
+```text
+Roda offline no navegador; destaca padrões informais e gera texto corporativo limpo.
+```
+
+</details>
+
+> [!NOTE]
+> **Escopo e Evolução:** HTML5/CSS3/JS puros. Pode evoluir com dicionários de regras configuráveis em JSON.
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-B30000?style=for-the-badge&logo=github&logoColor=white" alt="Return to Root" />
+    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-D13239?style=for-the-badge&logo=github&logoColor=white" alt="Return_to_ETEC_Root" />
+  </a>
+  <a href="https://johnathanpereira.com.br/">
+    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
 </div>

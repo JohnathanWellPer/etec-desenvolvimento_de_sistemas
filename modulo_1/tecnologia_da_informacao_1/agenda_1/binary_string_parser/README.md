@@ -1,113 +1,165 @@
 <div align="center">
   <h1>Binary String Parser</h1>
   <p>
-    <em>Text-to-Binary Conversion Tool | ETEC - TI 1</em><br>
-    <em>Ferramenta de Conversão de Texto para Binário | ETEC - TI 1</em>
+    <em>ASCII / UTF-8 Text-to-Binary Bitwise Visualizer — Applied Data Representation (ETEC · TI1)</em><br>
+    <em>Conversor e Visualizador Texto-Binário (ASCII/UTF-8) — Representação de Dados (ETEC · TI1)</em>
   </p>
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
+    <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+    <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+    <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
+  <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>
   </p>
 </div>
 
-<br/>
-
-<div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
-</div>
-
-<br/>
-<hr/>
-<br/>
+---
 
 <div id="english"></div>
 
-## Study Context
+## Engineering Snapshot
 
-> Project developed as the practical basis for the **Information Technology 1 (TI 1) course at ETEC**. The academic objective was the study of computer systems fundamentals, processor architecture, and the binary representation of information. To elevate the study level, the theory of low-level data abstraction was materialized into the creation of a real, functional application.
+| 01 / Operational Problem | 02 / Applied Theory | 03 / Verification &amp; Craft |
+| :--- | :--- | :--- |
+| Inspect exact 8-bit binary encoding of characters when debugging serialization or encodings. | Apply **ETEC · TI1** binary/ASCII representation concepts using `charCodeAt()` and 8-bit padding. | Real-time browser converter displaying byte-aligned binary output. |
 
-<br/>
+## Problem &amp; Applied Theory
 
-## The Application
+> Built upon **ETEC · Information Technology I**, Binary String Parser turns binary representation theory into a **real-time byte inspection tool** converting strings into padded 8-bit binary sequences.
 
-An autonomous client-side web tool for translating human text into machine language. The system captures characters in real-time and delivers the exact mathematical conversion (Base 2) in 8-bit packets (Bytes), emulating via software what the logical units of physical processors execute.
+## Architecture &amp; Tech X-Ray
 
-<br/>
+| Module | Responsibility | Key Symbols |
+| :--- | :--- | :--- |
+| `index.html` | Text input and binary output display | `DOM structure` |
+| `style.css` | Monospace byte-grid styling | `UI styles` |
+| `script.js` | Character-to-8-bit binary conversion logic | `Bitwise / radix-2 parser` |
 
-## Business Rules (Applied Logic)
+<details>
+<summary><strong>Tech X-Ray — Execution &amp; Component Flow (Mermaid)</strong></summary>
 
-The system's intelligence was structured under three logical pillars of software engineering:
+```mermaid
+flowchart LR
+    Text["Input String"] --> Loop["charCodeAt() -> toString(2)"]
+    Loop --> Pad["padStart(8, '0')"]
+    Pad --> View["Byte-Aligned Output"]
+```
 
-1. **Input (Validation):** *Guard Clauses* intercept the request and block processing if the user attempts to convert empty or null fields, preventing execution failures.
-2. **Processing (Algorithmic Engineering):**
-   - Extraction of the numerical value of each typed character based on the **ASCII Table**.
-   - Mathematical conversion via successive divisions of the decimal value to the Binary System.
-   - String Formatting (*Padding*): Dynamic left-padding with zeros to ensure all packets have exact 8-bit blocks (1 Byte).
-3. **Output (Dynamic Feedback):** Concatenation of the generated bit string and injection of the final machine code directly into the user interface (DOM Manipulation).
+</details>
 
-<br/>
+## Operational Flow
+
+```mermaid
+flowchart TD
+    Char["Read Character"] --> Code["Extract UTF-16/ASCII code point"]
+    Code --> Bin["Convert to base-2 & pad to 8 bits"]
+    Bin --> Join["Render space-separated bytes"]
+```
+
+## Domain Contract &amp; Guardrails
+
+| Operation / Rule | Precondition | Effect | Guardrail |
+| :--- | :--- | :--- | :--- |
+| `Parse character` | Valid UTF-16 code unit | Outputs 8-bit zero-padded byte | Handles empty string cleanly |
 
 ## How to Run (Local Deploy)
 
-As a native web application, the system requires no installation of packages, dependencies, databases, or servers (such as Apache/PHP).
+```powershell
+start index.html
+```
 
-1. Clone this repository or download the files.
-2. Navigate to the folder and double-click the `index.html` file.
-3. The interface will automatically open in your default web browser, fully ready for interactions and testing.
+<details>
+<summary><strong>Verified Local Behavior</strong></summary>
 
-<br/>
-<hr/>
-<br/>
+```text
+Converts arbitrary input text into space-separated 8-bit binary bytes in real time.
+```
+
+</details>
+
+> [!NOTE]
+> **Scope &amp; Evolution:** Zero external dependencies. Can be extended with reverse binary-to-text decoding and hex view.
+
+<br/><hr/><br/>
 
 <div id="portuguese"></div>
 
-## Contexto do Estudo
+## Resumo de Engenharia
 
-> Projeto desenvolvido como base prática da **disciplina de Tecnologia da Informação 1 (TI 1) da ETEC**. O objetivo acadêmico foi o estudo dos fundamentos de sistemas computacionais, arquitetura de processadores e a representação binária da informação. Para elevar o nível do estudo, a teoria de abstração de dados de baixo nível foi materializada na criação de uma aplicação real e funcional.
+| 01 / Dor Operacional | 02 / Teoria Aplicada | 03 / Verificação e Qualidade |
+| :--- | :--- | :--- |
+| Inspecionar a codificação binária de 8 bits de caracteres ao depurar encodings. | Aplicar conceitos de representação binária/ASCII (**ETEC · TI1**) com `charCodeAt()` e padding de 8 bits. | Conversor instantâneo no navegador exibindo bytes alinhados. |
 
-<br/>
+## Problema Real e Base Teórica
 
-## A Aplicação
+> Baseado em **ETEC · Tecnologia da Informação I**, o Binary String Parser transforma teoria de representação binária em um **inspetor de bytes em tempo real**, convertendo strings em sequências binárias alinhadas de 8 bits.
 
-Uma ferramenta autônoma operando no lado do cliente (Client-Side) para tradução de texto humano em linguagem de máquina. O sistema captura caracteres em tempo real e entrega a exata conversão matemática (Base 2) em pacotes de 8 bits (Bytes), emulando via software o que as unidades lógicas dos processadores físicos executam.
+## Arquitetura &amp; Raio-X Técnico
 
-<br/>
+| Módulo | Responsabilidade | Símbolos Principais |
+| :--- | :--- | :--- |
+| `index.html` | Entrada de texto e visor de saída binária | `Estrutura DOM` |
+| `style.css` | Estilização monoespaçada para leitura de bytes | `Estilos UI` |
+| `script.js` | Lógica de conversão de caractere para binário 8 bits | `Parser base 2` |
 
-## Regras de Negócio (Lógica Aplicada)
+<details>
+<summary><strong>Raio-X Técnico — Fluxo de Execução e Componentes (Mermaid)</strong></summary>
 
-A inteligência do sistema foi estruturada sob três pilares lógicos de engenharia de software:
+```mermaid
+flowchart LR
+    Text["Texto de Entrada"] --> Loop["charCodeAt() -> toString(2)"]
+    Loop --> Pad["padStart(8, '0')"]
+    Pad --> View["Saída Alinhada em Bytes"]
+```
 
-1. **Entrada (Validação):** *Cláusulas de Guarda* (Guard Clauses) interceptam a requisição e bloqueiam o processamento caso o usuário tente converter campos vazios ou nulos, prevenindo falhas de execução.
-2. **Processamento (Engenharia Algorítmica):**
-   - Extração do valor numérico de cada caractere digitado com base na **Tabela ASCII**.
-   - Conversão matemática via divisões sucessivas do valor decimal para o Sistema Binário.
-   - Formatação de String (*Padding*): Preenchimento dinâmico com zeros à esquerda para garantir que todos os pacotes possuam blocos exatos de 8 bits (1 Byte).
-3. **Saída (Feedback Dinâmico):** Concatenação da cadeia de bits gerada e injeção do código de máquina final diretamente na interface do usuário (DOM Manipulation).
+</details>
 
-<br/>
+## Fluxo Operacional
+
+```mermaid
+flowchart TD
+    Char["Ler Caractere"] --> Code["Extrair código ASCII/UTF-16"]
+    Code --> Bin["Converter para base 2 e completar 8 bits"]
+    Bin --> Join["Exibir bytes separados por espaço"]
+```
+
+## Contrato de Domínio e Travas
+
+| Operação / Regra | Pré-condição | Efeito | Trava (`Guardrail`) |
+| :--- | :--- | :--- | :--- |
+| `Converter caractere` | Código UTF-16 válido | Gera byte de 8 bits com zero à esquerda | Trata string vazia sem erro |
 
 ## Como Executar (Deploy Local)
 
-Por ser uma aplicação web nativa, o sistema não exige instalação de pacotes, dependências, bancos de dados ou servidores (como Apache/PHP).
+```powershell
+start index.html
+```
 
-1. Faça o clone deste repositório ou o download dos arquivos.
-2. Navegue até a pasta e dê um duplo clique no arquivo `index.html`.
-3. A interface abrirá automaticamente no seu navegador web padrão, totalmente pronta para interações e testes.
+<details>
+<summary><strong>Comportamento Local Verificado</strong></summary>
+
+```text
+Converte texto em tempo real para bytes binários de 8 bits separados por espaço.
+```
+
+</details>
+
+> [!NOTE]
+> **Escopo e Evolução:** Zero dependências externas. Pode evoluir com decodificação reversa binário->texto e visão hexadecimal.
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-B30000?style=for-the-badge&logo=github&logoColor=white" alt="Return to Root" />
+    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-D13239?style=for-the-badge&logo=github&logoColor=white" alt="Return_to_ETEC_Root" />
+  </a>
+  <a href="https://johnathanpereira.com.br/">
+    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
 </div>

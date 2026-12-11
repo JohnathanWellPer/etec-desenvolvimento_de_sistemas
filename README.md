@@ -1,116 +1,80 @@
 <div align="center">
-  <h1>Hello, World! I'm Johnathan Pereira</h1>
+  <h1>Systems Development</h1>
   <p>
-    <em>Technical Degree in Systems Development</em><br>
-    <em>Técnico em Desenvolvimento de Sistemas</em>
+    <em>Applied Web, PHP &amp; Database Engineering Lab — ETEC Technical Degree | 2026–2027</em><br>
+    <em>Laboratório de Engenharia Web, PHP e Banco de Dados — Técnico ETEC | 2026–2027</em>
   </p>
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
+    <a href="https://www.php.net/docs.php"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
+    <a href="https://dev.mysql.com/doc/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
+    <a href="https://www.apachefriends.org/"><img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+    <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
+  <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>
   </p>
 </div>
 
-<br/>
-
-<div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
-  <img src="https://img.shields.io/badge/XAMPP-F37623?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
-  <img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
-  <img src="https://img.shields.io/badge/Antigravity_CLI-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity CLI" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-</div>
-
-<br/>
-<hr/>
-<br/>
-
-<div align="center">
-  <h2>My Site<br>Meu Site</h2>
-  <a href="https://johnathanpereira.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Website-johnathanpereira.com.br-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Personal Website">
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <h2>Featured Repositories<br>Repositórios em Destaque</h2>
-  <a href="https://github.com/JohnathanWellPer">
-    <img src="https://img.shields.io/badge/Main_Profile-Overview-D3D3D3?style=for-the-badge&logo=github&logoColor=black" alt="Main Profile">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
-    <img src="https://img.shields.io/badge/UNIVESP-Bachelor_of_Information_Technology-D13239?style=for-the-badge&logo=github&logoColor=white" alt="UNIVESP Portfolio">
-  </a>
-</div>
-
-<br/>
-<hr/>
-<br/>
+---
 
 <div id="english"></div>
 
-<div align="center">
-  <h2>Profile</h2>
-</div>
+## Engineering Snapshot
 
-**Course Structure & Certifications:**
-- **Module 1:** Systems Development Assistant
-  - *Subjects: Communication, Systems Development I, Information Technology I.*
-- **Module 2:** Computer Programmer
-  - *Subjects: Instrumental English, Systems Development II, Information Technology II, Capstone Project Planning (PTCC).*
-- **Module 3:** Systems Development Technician
-  - *Subjects: Organizational Ethics and Citizenship, Systems Development III, Information Technology III, Capstone Project Development (DTCC).*
+| 01 / Applied Philosophy | 02 / Technical Scope | 03 / Quality &amp; Verification |
+| :--- | :--- | :--- |
+| Technical coursework turned into practical web apps, server-side PHP handlers, MySQL setup tools, and architecture specs. | `7` deliverables covering PHP/MySQL provisioning, XSS-safe badge/email rendering, stock guards, linting, and capstone planning. | Tested locally on XAMPP Apache/MySQL and browsers, synced with [johnathanpereira.com.br](https://johnathanpereira.com.br/). |
 
-<br/>
-<hr/>
-<br/>
+## Applied Projects Index
+
+| Project | Operational Problem Solved | Stack | Verification | Code |
+| :--- | :--- | :--- | :--- | :--- |
+| **DB Setup Wizard** | Automate idempotent local MySQL schema provisioning (`TI2`) | PHP, MySQL, XAMPP | `try...catch` DDL runner | [Open](./modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard) |
+| **Corporate Badge Generator** | Issue standardized corporate ID badges server-side (`DS2`) | PHP, HTML5, CSS3 | XSS-safe `htmlspecialchars` | [Open](./modulo_2/desenvolvimento_de_sistemas_2/agenda_1/corporate_badge_generator) |
+| **Corporate Mailer** | Compose bilingual corporate/technical email drafts (`DS2`) | PHP, HTML5, CSS3 | Template selector + escaping | [Open](./modulo_2/ingles_instrumental/agenda_1/corporate_mailer) |
+| **TechRecycle Vision** | Architect reverse-logistics MVP for e-waste (`PTCC`) | Markdown | Structured vision spec | [Open](./modulo_2/planejamento_do_trabalho_de_conclusao_de_curso/agenda_1/techrecycle_vision) |
+| **Logical Inventory Control** | Block negative stock dispatches and flag low-stock items (`DS1`) | HTML5, CSS3, JS | Balance guardrails | [Open](./modulo_1/desenvolvimento_de_sistemas_1/agenda_1/logical_inventory_control_system) |
+| **Corporate TechLinter** | Flag informal phrasing in technical/corporate writing (`DS1`) | HTML5, CSS3, JS | Deterministic regex linter | [Open](./modulo_1/comunicacao/agenda_1/corporate_techlinter) |
+| **Binary String Parser** | Inspect 8-bit binary encoding of characters (`TI1`) | HTML5, CSS3, JS | Real-time byte parser | [Open](./modulo_1/tecnologia_da_informacao_1/agenda_1/binary_string_parser) |
+
+> [!NOTE]
+> **Academic Progression:** Module 1 completed; currently in Module 2 of 3 (`2026–2027`).
+
+<br/><hr/><br/>
 
 <div id="portuguese"></div>
 
-<div align="center">
-  <h2>Perfil</h2>
-</div>
+## Resumo de Engenharia
 
-**Estrutura do Curso e Certificações:**
-- **Módulo 1:** Auxiliar em Desenvolvimento de Sistemas
-  - *Disciplinas: Comunicação, Desenvolvimento de Sistemas I, Tecnologia da Informação I.*
-- **Módulo 2:** Programador de Computadores
-  - *Disciplinas: Inglês Instrumental, Desenvolvimento de Sistemas II, Tecnologia da Informação II, Planejamento do Trabalho de Conclusão de Curso (PTCC).*
-- **Módulo 3:** Técnico em Desenvolvimento de Sistemas
-  - *Disciplinas: Ética e Cidadania Organizacional, Desenvolvimento de Sistemas III, Tecnologia da Informação III, Desenvolvimento do Trabalho de Conclusão de Curso (DTCC).*
+| 01 / Filosofia Aplicada | 02 / Escopo Técnico | 03 / Qualidade e Verificação |
+| :--- | :--- | :--- |
+| Disciplinas técnicas convertidas em aplicações web, handlers PHP server-side, setup MySQL e especificações de arquitetura. | `7` entregas cobrindo provisionamento PHP/MySQL, geração segura de crachás/e-mails, travas de estoque, linting e PTCC. | Validado localmente em XAMPP Apache/MySQL e navegador, sincronizado com [johnathanpereira.com.br](https://johnathanpereira.com.br/). |
+
+## Índice de Projetos Aplicados
+
+| Projeto | Dor Operacional Resolvida | Stack | Verificação | Código |
+| :--- | :--- | :--- | :--- | :--- |
+| **DB Setup Wizard** | Automatizar provisionamento idempotente de banco MySQL (`TI2`) | PHP, MySQL, XAMPP | Executor DDL com `try...catch` | [Abrir](./modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard) |
+| **Corporate Badge Generator** | Emitir crachás corporativos padronizados no servidor (`DS2`) | PHP, HTML5, CSS3 | Sanitização `htmlspecialchars` | [Abrir](./modulo_2/desenvolvimento_de_sistemas_2/agenda_1/corporate_badge_generator) |
+| **Corporate Mailer** | Gerar rascunhos de e-mails corporativos bilíngues (`DS2`) | PHP, HTML5, CSS3 | Seletor de template + escape | [Abrir](./modulo_2/ingles_instrumental/agenda_1/corporate_mailer) |
+| **TechRecycle Vision** | Especificar MVP de logística reversa de lixo eletrônico (`PTCC`) | Markdown | Documento de visão estruturado | [Abrir](./modulo_2/planejamento_do_trabalho_de_conclusao_de_curso/agenda_1/techrecycle_vision) |
+| **Logical Inventory Control** | Bloquear saldo negativo e alertar estoque mínimo (`DS1`) | HTML5, CSS3, JS | Travas de saldo em tempo real | [Abrir](./modulo_1/desenvolvimento_de_sistemas_1/agenda_1/logical_inventory_control_system) |
+| **Corporate TechLinter** | Apontar informalidades em escrita corporativa e técnica (`DS1`) | HTML5, CSS3, JS | Motor de regras regex | [Abrir](./modulo_1/comunicacao/agenda_1/corporate_techlinter) |
+| **Binary String Parser** | Inspecionar codificação binária de 8 bits por caractere (`TI1`) | HTML5, CSS3, JS | Parser binário em tempo real | [Abrir](./modulo_1/tecnologia_da_informacao_1/agenda_1/binary_string_parser) |
+
+> [!NOTE]
+> **Progresso Acadêmico:** Módulo 1 concluído; cursando Módulo 2 de 3 (`2026–2027`).
 
 <br/>
-<hr/>
-<br/>
 
 <div align="center">
-  <h2>GitHub Stats<br>Estatísticas do GitHub</h2>
-  <img src="https://github-readme-stats-mu-two-29.vercel.app/api?username=JohnathanWellPer&show_icons=true&theme=dark&hide_border=true&title_color=0077B5&icon_color=0077B5" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-mu-two-29.vercel.app/api/top-langs/?username=JohnathanWellPer&layout=compact&theme=dark&hide_border=true&title_color=0077B5" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <h3>Contact<br>Contato</h3>
-  <a href="https://www.linkedin.com/in/johnathanwellper/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <a href="https://github.com/JohnathanWellPer">
+    <img src="https://img.shields.io/badge/Return_to_GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="Return to Profile" />
   </a>
-  <a href="mailto:johnathanwellper@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://wa.me/5519999871108" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  <a href="https://johnathanpereira.com.br/">
+    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
 </div>

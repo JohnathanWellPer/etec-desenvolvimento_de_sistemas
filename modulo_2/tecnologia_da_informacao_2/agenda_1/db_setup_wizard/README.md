@@ -1,101 +1,167 @@
 <div align="center">
   <h1>DB Setup Wizard</h1>
   <p>
-    <em>Database Initialization Automation | ETEC - TI2</em><br>
-    <em>Automação de Inicialização de Banco de Dados | ETEC - TI2</em>
+    <em>Automated MySQL Schema Provisioning Interface — Applied Databases &amp; PHP (ETEC · TI2)</em><br>
+    <em>Interface Automatizada de Provisionamento MySQL — Banco de Dados e PHP (ETEC · TI2)</em>
   </p>
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
+    <a href="https://www.php.net/docs.php"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></a>
+    <a href="https://dev.mysql.com/doc/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
+    <a href="https://www.apachefriends.org/"><img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+    <a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
+    <a href="https://git-scm.com/doc"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+    <a href="https://docs.github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
+    <a href="https://antigravity.google/"><img src="https://img.shields.io/badge/Antigravity-00B86B?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" /></a>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  </p>
+  <p>
     <a href="#english">English</a> | <a href="#portuguese">Português</a>
   </p>
 </div>
 
-<br/>
-
-<div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
-  <img src="https://img.shields.io/badge/Antigravity_(agy)-012456?style=for-the-badge&logo=powershell&logoColor=white" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=white" alt="Notepad++" />
-</div>
-
-<br/>
-<hr/>
-<br/>
+---
 
 <div id="english"></div>
 
-## Study Context
+## Engineering Snapshot
 
-> This project bridges software engineering and infrastructure management by automating the initialization of a database. Instead of relying on manual SQL execution via tools like phpMyAdmin or CLI, I developed a custom server-side interface that acts as a deployment wizard, executing DDL (Data Definition Language) commands programmatically.
+| 01 / Operational Problem | 02 / Applied Theory | 03 / Verification &amp; Craft |
+| :--- | :--- | :--- |
+| Eliminate repetitive manual SQL setup and cryptic connection errors in local environments. | Apply **ETEC · TI2** relational DDL provisioning (`CREATE DATABASE IF NOT EXISTS`) with `try...catch`. | Tested on XAMPP Apache + MySQL providing instant visual connection and schema feedback. |
 
-<br/>
+## Problem &amp; Applied Theory
 
-## The Application
+> Turning **ETEC · Information Technology II** into an infrastructure helper, DB Setup Wizard automates **local MySQL database provisioning via PHP**, wrapping `mysqli`/`PDO` connection and DDL execution in defensive `try...catch` blocks.
 
-The "DB Setup Wizard" is a PHP-powered web interface configured to connect with a local MySQL server (XAMPP environment). Upon interaction, it attempts to execute a `CREATE DATABASE` statement for a simulated banking system, providing real-time color-coded feedback to the user on the screen.
+## Architecture &amp; Tech X-Ray
 
-<br/>
+| Module | Responsibility | Key Symbols |
+| :--- | :--- | :--- |
+| `index.php` | PHP MySQL connector, idempotent DDL runner, and operator status UI | `try...catch + DDL setup` |
 
-## Business Rules (Applied Logic)
+<details>
+<summary><strong>Tech X-Ray — Execution &amp; Component Flow (Mermaid)</strong></summary>
 
-1. **Automated Infrastructure Provisioning:** The backend establishes a secure connection to the local database server and executes structural SQL logic instantly via an HTTP POST request.
-2. **Defensive Programming & Exception Handling:** Using native `try...catch` blocks, the system anticipates SQL exceptions (such as attempting to create a database that already exists). Instead of crashing, it catches the exception and renders a formatted warning in the UI, ensuring system stability.
+```mermaid
+flowchart LR
+    UI["Wizard Trigger"] --> Conn["PHP MySQL Connection"]
+    Conn --> DDL["CREATE DATABASE IF NOT EXISTS"]
+    DDL --> Status["Success / Error Feedback"]
+```
 
-<br/>
+</details>
+
+## Operational Flow
+
+```mermaid
+flowchart TD
+    Start["Run Setup"] --> TryConn{"MySQL reachable?"}
+    TryConn -- No --> Catch["Catch Exception & display safe error"]
+    TryConn -- Yes --> Exec["Execute idempotent DDL"]
+    Exec --> Done["Report database ready"]
+```
+
+## Domain Contract &amp; Guardrails
+
+| Operation / Rule | Precondition | Effect | Guardrail |
+| :--- | :--- | :--- | :--- |
+| `Database Connection` | Local MySQL service running | Establishes authenticated handle | Catches connection failure via `try...catch` |
+| `Schema Provisioning` | Valid DB identifier | Runs `CREATE DATABASE IF NOT EXISTS` | Idempotent — safe to re-run |
 
 ## How to Run (Local Deploy)
 
-1. Start the **Apache** and **MySQL** services in your XAMPP Control Panel.
-2. Clone this repository into the Apache root folder (`htdocs`).
-3. Access `http://localhost/[repository_path]/index.php` in your browser.
-4. Click "DEPLOY DATABASE" and monitor the visual feedback panel.
+```powershell
+php -S localhost:8000
+```
 
-<br/>
-<hr/>
-<br/>
+<details>
+<summary><strong>Verified Local Behavior</strong></summary>
+
+```text
+Start XAMPP MySQL and open http://localhost:8000/index.php to provision the local schema.
+```
+
+</details>
+
+> [!NOTE]
+> **Scope &amp; Evolution:** Designed for local XAMPP development. Production evolution moves credentials to `.env` and adds migration versioning.
+
+<br/><hr/><br/>
 
 <div id="portuguese"></div>
 
-## Contexto do Estudo
+## Resumo de Engenharia
 
-> Este projeto conecta a engenharia de software ao gerenciamento de infraestrutura ao automatizar a inicialização de um banco de dados. Em vez de depender da execução manual de SQL por meio de ferramentas como phpMyAdmin ou CLI, desenvolvi uma interface customizada do lado do servidor que atua como um assistente de implantação, executando comandos DDL (Data Definition Language) de forma programática.
+| 01 / Dor Operacional | 02 / Teoria Aplicada | 03 / Verificação e Qualidade |
+| :--- | :--- | :--- |
+| Eliminar criação manual repetitiva de bancos e erros opacos de conexão em ambiente local. | Aplicar **ETEC · TI2** com DDL relacional (`CREATE DATABASE IF NOT EXISTS`) e blocos `try...catch`. | Validado em XAMPP Apache + MySQL com retorno visual imediato de conexão e schema. |
 
-<br/>
+## Problema Real e Base Teórica
 
-## A Aplicação
+> Transformando **ETEC · Tecnologia da Informação II** em utilitário de infraestrutura, o DB Setup Wizard automatiza o **provisionamento local de bancos MySQL via PHP**, protegendo conexão e execução DDL com blocos defensivos `try...catch`.
 
-O "DB Setup Wizard" é uma interface web baseada em PHP configurada para se conectar a um servidor MySQL local (ambiente XAMPP). Ao interagir, a aplicação tenta executar uma instrução `CREATE DATABASE` para um sistema bancário simulado, fornecendo feedback visual em tempo real na tela.
+## Arquitetura &amp; Raio-X Técnico
 
-<br/>
+| Módulo | Responsabilidade | Símbolos Principais |
+| :--- | :--- | :--- |
+| `index.php` | Conector PHP/MySQL, executor DDL idempotente e painel de status | `try...catch + DDL setup` |
 
-## Regras de Negócio (Lógica Aplicada)
+<details>
+<summary><strong>Raio-X Técnico — Fluxo de Execução e Componentes (Mermaid)</strong></summary>
 
-1. **Provisionamento Automatizado de Infraestrutura:** O backend estabelece uma conexão segura com o servidor de banco de dados local e executa lógicas estruturais SQL instantaneamente via uma requisição HTTP POST.
-2. **Programação Defensiva e Tratamento de Exceções:** Utilizando blocos nativos `try...catch`, o sistema antecipa exceções SQL (como a tentativa de criar um banco que já existe). Em vez de falhar criticamente, a aplicação captura a exceção e renderiza um aviso formatado na interface, garantindo a estabilidade do sistema.
+```mermaid
+flowchart LR
+    UI["Gatilho Wizard"] --> Conn["Conexão PHP MySQL"]
+    Conn --> DDL["CREATE DATABASE IF NOT EXISTS"]
+    DDL --> Status["Retorno Sucesso / Erro"]
+```
 
-<br/>
+</details>
+
+## Fluxo Operacional
+
+```mermaid
+flowchart TD
+    Start["Iniciar Setup"] --> TryConn{"MySQL acessível?"}
+    TryConn -- Não --> Catch["Capturar exceção e exibir erro seguro"]
+    TryConn -- Sim --> Exec["Executar DDL idempotente"]
+    Exec --> Done["Confirmar banco pronto"]
+```
+
+## Contrato de Domínio e Travas
+
+| Operação / Regra | Pré-condição | Efeito | Trava (`Guardrail`) |
+| :--- | :--- | :--- | :--- |
+| `Conexão com Banco` | Serviço MySQL ativo | Abre sessão autenticada | Captura falhas com `try...catch` |
+| `Provisionamento DDL` | Nome de banco válido | Executa `CREATE DATABASE IF NOT EXISTS` | Idempotente — seguro para reexecutar |
 
 ## Como Executar (Deploy Local)
 
-1. Inicie os serviços **Apache** e **MySQL** no seu XAMPP Control Panel.
-2. Faça o clone deste repositório na pasta raiz do Apache (`htdocs`).
-3. Acesse `http://localhost/[caminho_do_repositorio]/index.php` no seu navegador.
-4. Clique em "DEPLOY DATABASE" e monitore o painel de feedback visual.
+```powershell
+php -S localhost:8000
+```
+
+<details>
+<summary><strong>Comportamento Local Verificado</strong></summary>
+
+```text
+Inicie o MySQL no XAMPP e acesse http://localhost:8000/index.php para provisionar o banco local.
+```
+
+</details>
+
+> [!NOTE]
+> **Escopo e Evolução:** Projetado para desenvolvimento local no XAMPP. Evolução para produção move credenciais para `.env` e versiona migrações.
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-B30000?style=for-the-badge&logo=github&logoColor=white" alt="Return to Root" />
+    <img src="https://img.shields.io/badge/Return_to_ETEC_Root-D13239?style=for-the-badge&logo=github&logoColor=white" alt="Return_to_ETEC_Root" />
+  </a>
+  <a href="https://johnathanpereira.com.br/">
+    <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
 </div>
