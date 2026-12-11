@@ -26,12 +26,13 @@
 
 | 01 / Applied Philosophy | 02 / Technical Scope | 03 / Quality &amp; Verification |
 | :--- | :--- | :--- |
-| Technical coursework turned into practical web apps, server-side PHP handlers, MySQL setup tools, and architecture specs. | `7` deliverables covering PHP/MySQL provisioning, XSS-safe badge/email rendering, stock guards, linting, and capstone planning. | Tested locally on XAMPP Apache/MySQL and browsers, synced with [johnathanpereira.com.br](https://johnathanpereira.com.br/). |
+| Technical coursework turned into practical web apps, server-side PHP handlers, MySQL setup tools, and architecture specs. | `8` deliverables covering PHP/MySQL provisioning, XSS-safe badge/email rendering, stock guards, linting, and TCC capstone planning. | Tested locally on XAMPP Apache/MySQL and browsers, synced with [johnathanpereira.com.br](https://johnathanpereira.com.br/). |
 
 ## Applied Projects Index
 
 | Project | Operational Problem Solved | Stack | Verification | Code |
 | :--- | :--- | :--- | :--- | :--- |
+| **Diário de Humor (TCC)** | Daily mood tracking &amp; CVV/SUS support web app specification (`PTCC`) | Markdown, UML | Delivered PTCC spec (`PO / DevOps / QA`) | [Open](./modulo_2/planejamento_do_trabalho_de_conclusao_de_curso/diario_de_humor) |
 | **DB Setup Wizard** | Automate idempotent local MySQL schema provisioning (`TI2`) | PHP, MySQL, XAMPP | `try...catch` DDL runner | [Open](./modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard) |
 | **Corporate Badge Generator** | Issue standardized corporate ID badges server-side (`DS2`) | PHP, HTML5, CSS3 | XSS-safe `htmlspecialchars` | [Open](./modulo_2/desenvolvimento_de_sistemas_2/agenda_1/corporate_badge_generator) |
 | **Corporate Mailer** | Compose bilingual corporate/technical email drafts (`DS2`) | PHP, HTML5, CSS3 | Template selector + escaping | [Open](./modulo_2/ingles_instrumental/agenda_1/corporate_mailer) |
@@ -51,12 +52,13 @@
 
 | 01 / Filosofia Aplicada | 02 / Escopo Técnico | 03 / Qualidade e Verificação |
 | :--- | :--- | :--- |
-| Disciplinas técnicas convertidas em aplicações web, handlers PHP server-side, setup MySQL e especificações de arquitetura. | `7` entregas cobrindo provisionamento PHP/MySQL, geração segura de crachás/e-mails, travas de estoque, linting e PTCC. | Validado localmente em XAMPP Apache/MySQL e navegador, sincronizado com [johnathanpereira.com.br](https://johnathanpereira.com.br/). |
+| Disciplinas técnicas convertidas em aplicações web, handlers PHP server-side, setup MySQL e especificações de arquitetura. | `8` entregas cobrindo provisionamento PHP/MySQL, geração segura de crachás/e-mails, travas de estoque, linting e planejamento de TCC. | Validado localmente em XAMPP Apache/MySQL e navegador, sincronizado com [johnathanpereira.com.br](https://johnathanpereira.com.br/). |
 
 ## Índice de Projetos Aplicados
 
 | Projeto | Dor Operacional Resolvida | Stack | Verificação | Código |
 | :--- | :--- | :--- | :--- | :--- |
+| **Diário de Humor (TCC)** | Especificação de plataforma web de monitoramento emocional e apoio CVV/SUS (`PTCC`) | Markdown, UML | Especificação PTCC entregue (`PO / DevOps / QA`) | [Abrir](./modulo_2/planejamento_do_trabalho_de_conclusao_de_curso/diario_de_humor) |
 | **DB Setup Wizard** | Automatizar provisionamento idempotente de banco MySQL (`TI2`) | PHP, MySQL, XAMPP | Executor DDL com `try...catch` | [Abrir](./modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard) |
 | **Corporate Badge Generator** | Emitir crachás corporativos padronizados no servidor (`DS2`) | PHP, HTML5, CSS3 | Sanitização `htmlspecialchars` | [Abrir](./modulo_2/desenvolvimento_de_sistemas_2/agenda_1/corporate_badge_generator) |
 | **Corporate Mailer** | Gerar rascunhos de e-mails corporativos bilíngues (`DS2`) | PHP, HTML5, CSS3 | Seletor de template + escape | [Abrir](./modulo_2/ingles_instrumental/agenda_1/corporate_mailer) |
