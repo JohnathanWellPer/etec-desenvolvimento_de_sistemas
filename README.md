@@ -41,7 +41,7 @@
 | **Binary String Parser** | Inspect 8-bit binary encoding of characters (`TI1`) | HTML5, CSS3, JS | Real-time byte parser | [Open](./modulo_1/tecnologia_da_informacao_1/agenda_1/binary_string_parser) |
 
 > [!NOTE]
-> **Academic Progression:** Module 1 completed; currently in Module 2 of 3 (`2026–2027`).
+> **Academic Progression:** Modules 1 and 2 completed (`2026–2027`); currently on academic recess, advancing to **Module 3** in February 2027.
 
 <br/><hr/><br/>
 
@@ -66,7 +66,7 @@
 | **Binary String Parser** | Inspecionar codificação binária de 8 bits por caractere (`TI1`) | HTML5, CSS3, JS | Parser binário em tempo real | [Abrir](./modulo_1/tecnologia_da_informacao_1/agenda_1/binary_string_parser) |
 
 > [!NOTE]
-> **Progresso Acadêmico:** Módulo 1 concluído; cursando Módulo 2 de 3 (`2026–2027`).
+> **Progresso Acadêmico:** Módulos 1 e 2 concluídos (`2026–2027`); em recesso acadêmico, avançando para o **Módulo 3** em fevereiro de 2027.
 
 <br/>
 
@@ -85,6 +85,6 @@
     <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
   <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
-    <img src="https://img.shields.io/badge/UNIVESP_TI-D13239?style=for-the-badge&logo=github&logoColor=white" alt="UNIVESP TI" />
+    <img src="https://img.shields.io/badge/UNIVESP_IT_Degree-D13239?style=for-the-badge&logo=academia&logoColor=white" alt="UNIVESP IT Degree" />
   </a>
 </div>
