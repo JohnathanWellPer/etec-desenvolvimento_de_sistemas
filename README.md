@@ -81,10 +81,13 @@
   <a href="https://github.com/JohnathanWellPer">
     <img src="https://img.shields.io/badge/Return_to_GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="Return to Profile" />
   </a>
+  <a href="https://github.com/JohnathanWellPer/johnathanpereira.com.br">
+    <img src="https://img.shields.io/badge/Portfolio_Repo-1E3A8A?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Repo" />
+  </a>
   <a href="https://johnathanpereira.com.br/">
     <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
   <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
-    <img src="https://img.shields.io/badge/UNIVESP_IT_Degree-D13239?style=for-the-badge&logo=academia&logoColor=white" alt="UNIVESP IT Degree" />
+    <img src="https://img.shields.io/badge/Bachelor_of_Information_Technology_(UNIVESP)-B91C1C?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Bachelor of Information Technology (UNIVESP)" />
   </a>
 </div>
