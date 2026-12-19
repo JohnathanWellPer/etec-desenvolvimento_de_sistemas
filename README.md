@@ -34,14 +34,14 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **DB Setup Wizard** | Automate idempotent local MySQL schema provisioning (`TI2`) | PHP, MySQL, XAMPP | `try...catch` DDL runner | [Open](./modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard) |
 | **Corporate Badge Generator** | Issue standardized corporate ID badges server-side (`DS2`) | PHP, HTML5, CSS3 | XSS-safe `htmlspecialchars` | [Open](./modulo_2/desenvolvimento_de_sistemas_2/agenda_1/corporate_badge_generator) |
-| **Corporate Mailer** | Compose bilingual corporate/technical email drafts (`DS2`) | PHP, HTML5, CSS3 | Template selector + escaping | [Open](./modulo_2/ingles_instrumental/agenda_1/corporate_mailer) |
+| **Corporate Mailer** | Compose bilingual corporate/technical email drafts (`Inglês Instrumental`) | PHP, HTML5, CSS3 | Template selector + escaping | [Open](./modulo_2/ingles_instrumental/agenda_1/corporate_mailer) |
 | **TechRecycle Vision** | Architect reverse-logistics MVP for e-waste (`PTCC`) | Markdown | Structured vision spec | [Open](./modulo_2/planejamento_do_trabalho_de_conclusao_de_curso/agenda_1/techrecycle_vision) |
 | **Logical Inventory Control** | Block negative stock dispatches and flag low-stock items (`DS1`) | HTML5, CSS3, JS | Balance guardrails | [Open](./modulo_1/desenvolvimento_de_sistemas_1/agenda_1/logical_inventory_control_system) |
-| **Corporate TechLinter** | Flag informal phrasing in technical/corporate writing (`DS1`) | HTML5, CSS3, JS | Deterministic regex linter | [Open](./modulo_1/comunicacao/agenda_1/corporate_techlinter) |
+| **Corporate TechLinter** | Flag informal phrasing in technical/corporate writing (`Comunicação`) | HTML5, CSS3, JS | Deterministic regex linter | [Open](./modulo_1/comunicacao/agenda_1/corporate_techlinter) |
 | **Binary String Parser** | Inspect 8-bit binary encoding of characters (`TI1`) | HTML5, CSS3, JS | Real-time byte parser | [Open](./modulo_1/tecnologia_da_informacao_1/agenda_1/binary_string_parser) |
 
 > [!NOTE]
-> **Academic Progression:** Modules 1 and 2 completed (`2026–2027`); currently on academic recess, advancing to **Module 3** in February 2027.
+> **Academic Progression:** Modules 1 and 2 completed (`2026–2027`); **Module 3** scheduled for the 1st half of 2027.
 
 <br/><hr/><br/>
 
@@ -59,14 +59,14 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **DB Setup Wizard** | Automatizar provisionamento idempotente de banco MySQL (`TI2`) | PHP, MySQL, XAMPP | Executor DDL com `try...catch` | [Abrir](./modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard) |
 | **Corporate Badge Generator** | Emitir crachás corporativos padronizados no servidor (`DS2`) | PHP, HTML5, CSS3 | Sanitização `htmlspecialchars` | [Abrir](./modulo_2/desenvolvimento_de_sistemas_2/agenda_1/corporate_badge_generator) |
-| **Corporate Mailer** | Gerar rascunhos de e-mails corporativos bilíngues (`DS2`) | PHP, HTML5, CSS3 | Seletor de template + escape | [Abrir](./modulo_2/ingles_instrumental/agenda_1/corporate_mailer) |
+| **Corporate Mailer** | Gerar rascunhos de e-mails corporativos bilíngues (`Inglês Instrumental`) | PHP, HTML5, CSS3 | Seletor de template + escape | [Abrir](./modulo_2/ingles_instrumental/agenda_1/corporate_mailer) |
 | **TechRecycle Vision** | Especificar MVP de logística reversa de lixo eletrônico (`PTCC`) | Markdown | Documento de visão estruturado | [Abrir](./modulo_2/planejamento_do_trabalho_de_conclusao_de_curso/agenda_1/techrecycle_vision) |
 | **Logical Inventory Control** | Bloquear saldo negativo e alertar estoque mínimo (`DS1`) | HTML5, CSS3, JS | Travas de saldo em tempo real | [Abrir](./modulo_1/desenvolvimento_de_sistemas_1/agenda_1/logical_inventory_control_system) |
-| **Corporate TechLinter** | Apontar informalidades em escrita corporativa e técnica (`DS1`) | HTML5, CSS3, JS | Motor de regras regex | [Abrir](./modulo_1/comunicacao/agenda_1/corporate_techlinter) |
+| **Corporate TechLinter** | Apontar informalidades em escrita corporativa e técnica (`Comunicação`) | HTML5, CSS3, JS | Motor de regras regex | [Abrir](./modulo_1/comunicacao/agenda_1/corporate_techlinter) |
 | **Binary String Parser** | Inspecionar codificação binária de 8 bits por caractere (`TI1`) | HTML5, CSS3, JS | Parser binário em tempo real | [Abrir](./modulo_1/tecnologia_da_informacao_1/agenda_1/binary_string_parser) |
 
 > [!NOTE]
-> **Progresso Acadêmico:** Módulos 1 e 2 concluídos (`2026–2027`); em recesso acadêmico, avançando para o **Módulo 3** em fevereiro de 2027.
+> **Progresso Acadêmico:** Módulos 1 e 2 concluídos (`2026–2027`); **Módulo 3** previsto para o 1º semestre de 2027.
 
 <br/>
 
